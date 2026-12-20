@@ -1,0 +1,26 @@
+{
+  "name": "My Custom Payloads",
+  "payloads": [
+    {
+      "id": "ftpsrv",
+      "name": "FTP Server",
+      "filename": "ftpsrv.elf",
+      "url": "https://github.com",
+      "description": "Simple FTP server on port 2121",
+      "version": "v0.19",
+      "category": "Networking",
+      "author": "john-tornblom",
+      "checksum": "OPTIONAL_SHA256_HASH_HERE"
+    },
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "filename": "kraken-mount.elf",
+      "url": "https://github.com",
+      "description": "Minimalist game mounter",
+      "version": "v1.0.0",
+      "category": "Game Loader",
+      "author": "quer3q"
+    }
+  ]
+}
