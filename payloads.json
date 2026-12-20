@@ -10,7 +10,7 @@
       "author": "Iziman127",
       "description": "Payload for fixing dualsense controllers with stick drift",
       "version": "v0.1",
-      "checksum": "sha256:a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa"
+      "checksum": "a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa"
     },
     {
       "id": "game-library-manager-ps5",
@@ -21,7 +21,7 @@
       "author": "leedsy90",
       "description": "PS5 payload that finds, moves, extracts and fixes games for ShadowMount Plus, with a phone-friendly web UI",
       "version": "v0.5.0",
-      "checksum": "sha256:79343fc3074124b45ba165f7800a72ae2710ccb13d10f5493fd9f68a7db20d8e"
+      "checksum": "79343fc3074124b45ba165f7800a72ae2710ccb13d10f5493fd9f68a7db20d8e"
     }
   ]
 }
