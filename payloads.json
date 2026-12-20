@@ -5,20 +5,22 @@
       "id": "ps5-dualsense-deadzone",
       "name": "Dualsense Deadzone Settings",
       "filename": "ps5-dualsense-deadzone.elf",
-      "url": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/latest/download/ps5-dualsense-deadzone.elf",
+      "url": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/download/v0.1/ps5-dualsense-deadzone.elf",
+      "source": "https://github.com/Iziman127/ps5-dualsense-deadzone",
+      "author": "Iziman127",
       "description": "Payload for fixing dualsense controllers with stick drift",
       "version": "v0.1",
-      "author": "Iziman127",
       "checksum": "sha256:a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa"
     },
     {
       "id": "game-library-manager-ps5",
       "name": "Game Library Manager",
       "filename": "glm-0.5.0.elf",
-      "url": "https://github.com/leedsy90/game-library-manager-ps5/releases/latest/download/glm-0.5.0.elf",
+      "url": "https://github.com/leedsy90/game-library-manager-ps5/releases/download/v0.5.0/glm-0.5.0.elf",
+      "source": "https://github.com/leedsy90/game-library-manager-ps5",
+      "author": "leedsy90",
       "description": "PS5 payload that finds, moves, extracts and fixes games for ShadowMount Plus, with a phone-friendly web UI",
       "version": "v0.5.0",
-      "author": "leedsy90",
       "checksum": "sha256:79343fc3074124b45ba165f7800a72ae2710ccb13d10f5493fd9f68a7db20d8e"
     }
   ]
