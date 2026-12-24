@@ -22,6 +22,17 @@
       "description": "PS5 payload that finds, moves, extracts and fixes games for ShadowMount Plus, with a phone-friendly web UI",
       "version": "v0.5.0",
       "checksum": "79343fc3074124b45ba165f7800a72ae2710ccb13d10f5493fd9f68a7db20d8e"
+    },
+    {
+      "id": "RecompStore",
+      "name": "Recomp Store",
+      "filename": "RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
+      "source": "https://github.com/elripalda/RecompStore",
+      "author": "elripalda",
+      "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
+      "version": "v4.0.0",
+      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745"
     }
   ]
 }
